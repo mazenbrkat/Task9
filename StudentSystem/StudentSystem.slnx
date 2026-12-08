@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="StudentSystem.ConsoleApp/StudentSystem.ConsoleApp.csproj" Id="360382d9-5643-4aa3-9ec4-ae184f4e2077" />
+  <Project Path="StudentSystem/StudentSystem.csproj" />
+</Solution>
